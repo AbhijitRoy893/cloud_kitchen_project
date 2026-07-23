@@ -1,3 +1,6 @@
+![MySQL](https://img.shields.io/badge/MySQL-8.0-blue)
+![Python](https://img.shields.io/badge/Python-3.9+-green)
+![Streamlit](https://img.shields.io/badge/Streamlit-1.35-red)
 # 🍔 Cloud Kitchen & Food Delivery Management System (MySQL Edition)
 
 A full SQL project modeled on real-world platforms like **Swiggy, Zomato, and EatClub** —
