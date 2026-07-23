@@ -1,0 +1,13 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment secrets — keep these out of GitHub
+.env
+.env.save
+
+# OS/editor junk
+.DS_Store
