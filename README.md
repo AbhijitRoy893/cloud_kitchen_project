@@ -158,4 +158,8 @@ Relationship summary and trigger-flow explanation.
 
 ---
 
-**Author:** Abhijit Roy
+**Author:** 
+
+**1. Abhijit Roy**
+
+**2. Aakash Nath**
